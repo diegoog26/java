@@ -1,0 +1,57 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package aulamulina2708;
+import java.util.Scanner;
+/**
+ *
+ * @author diego.ogaldino
+ */
+public class AulaMulina2708 {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        
+        /*
+        %d -> Imprime o formato inteiro
+        %f -> Imprime o formato real
+        %.2f >- Imprime com 2 decimais
+       ¨%X -> Imprime em hexa
+        %S -> Imprime em String
+        \n -> pula linha
+        \t -> tabulação(tab)
+        
+        */
+        
+        double nota;
+        int presenca;
+        boolean aprovado;
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.println("Digite a sua nota: ");
+        nota = sc.nextDouble();
+        System.out.println("Digite sua presença: ");
+        presenca = sc.nextInt();
+        
+        aprovado = (nota >= 6.0)&&(presenca >=75);
+        
+        System.out.println("Se for True: Aprovado");
+        System.out.println("Se for False: Reprovado");
+        System.out.println(aprovado);
+        
+        System.out.printf("Hoje eh dia %X \n", 29);
+        double x = 7.1492375;
+        System.out.printf("O valor final vale \t %05.1f", x);
+        /*
+        0 = Completa 0
+        5 = minimo 5 simbolos
+        1 = casa decimal
+        f = real
+        */
+        
+    }   
+    
+}
